@@ -1,1 +1,0 @@
-# BAGUZAE-11-algorithms-on-GitHub
